@@ -1,0 +1,27 @@
+// func intialise_session() -> []tests ["name":jk;lj, "desc:',ddccc"]
+// func  start(test_name) -> Type {
+    
+// 
+// stop()
+// submit()
+
+// stream cam status()-> nats ( ready:true/false, message: come close , go back )
+
+// func end_session()
+@mcp.tool
+async def initialize_session() -> list:
+
+    result = [
+        {
+        "name": "vision test 1",
+       "desc":"jhgkfdsgfksjgf"
+        },
+        {
+        "name": "vision test 1",
+       "desc":"jhgkfdsgfksjgf"
+        },
+        {
+        "name": "vision test 1",
+       "desc":"jhgkfdsgfksjgf"
+        }]
+    return result
